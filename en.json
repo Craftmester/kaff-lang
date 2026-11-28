@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "language": "en",
   "strings": {
     " · ${task.claimedCount}/${task.maxClaimers} jelentkező": " · ${task.claimedCount}/${task.maxClaimers} applicants",
@@ -813,6 +813,8 @@
     "Győzelem": "Win",
     "Döntetlen": "Draw",
     "Vereség": "Loss",
-    "Húzd az elemeket a táblára, a teli sorok és oszlopok eltűnnek.": "Drag the pieces onto the board, full rows and columns disappear."
+    "Húzd az elemeket a táblára, a teli sorok és oszlopok eltűnnek.": "Drag the pieces onto the board, full rows and columns disappear.",
+    "A telepítő fájl (APK) törölve.": "The installer file (APK) was deleted.",
+    "Engedélyezd a fájlhozzáférést, hogy a telepítő APK törölhető legyen.": "Allow file access so the installer APK can be deleted."
   }
 }
