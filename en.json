@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "language": "en",
  "strings": {
   " · ${task.claimedCount}/${task.maxClaimers} jelentkező": " · ${task.claimedCount}/${task.maxClaimers} applicants",
@@ -46,6 +46,7 @@
   "A kód 6 számjegyből áll.": "The code has 6 digits.",
   "A kód lejárt, kérj újat.": "The code has expired, request a new one.",
   "A kódot e-mailben kapod": "You get the code by email",
+  "A letöltés nem sikerült, ellenőrizd a kapcsolatot.": "The download failed, check your connection.",
   "A levelek és a chat üzenetek szövege a szerveren sem sima szövegként van elmentve. Zárolva, egy külön rendszerkulccsal tároljuk, így az adatbázis közvetlen megnyitásakor sem olvasható.": "Mail and chat message text is not stored as plain text on the server either. It is stored locked with a separate system key, so it is unreadable even if the database is opened directly.",
   "A levonás elmarad": "No deduction",
   "A levél elküldve.": "Mail sent.",
@@ -60,6 +61,7 @@
   "A naptárban jelöld ki, mettől meddig szeretnél szabadságot, és add meg az okot.": "Mark in the calendar from when to when you want leave and give the reason.",
   "A nyelvi csomag frissült.": "The language pack was updated.",
   "A nyelvi csomag naprakész, vagy nem érhető el a letöltés.": "The language pack is up to date, or the download is unavailable.",
+  "A nyelvi csomag naprakész.": "The language pack is up to date.",
   "A privát beszélgetésnél a partner profilképe látszik. A színtéma és az ikon mindkettőtöknél megjelenik.": "In a private chat the partner's profile picture is shown. The color theme and icon appear for both of you.",
   "A ranglista a tagokat az összegyűjtött XP szerint rendezi. Ha valaki megelőz, a sorrend élőben átrendeződik. Ha nem szeretnél szerepelni, a Biztonság és adatvédelem beállításban kiveheted magad.": "The leaderboard ranks members by the XP they collected. If someone overtakes another, the order reshuffles live. If you do not want to appear, remove yourself in Security and privacy settings.",
   "A rangok kezeléséhez Master HR jogosultság kell.": "Managing ranks requires Master HR permission.",
