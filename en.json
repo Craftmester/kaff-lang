@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "language": "en",
   "strings": {
     " · ${task.claimedCount}/${task.maxClaimers} jelentkező": " · ${task.claimedCount}/${task.maxClaimers} applicants",
@@ -806,13 +806,13 @@
     "Nem sikerült elmenteni az eredményt.": "Could not save the result.",
     "Block Blast": "Block Blast",
     "Tic Tac Toe": "Tic Tac Toe",
-    "Helyezd el az elemeket a táblán, a teli sorok és oszlopok eltűnnek.": "Place the pieces on the board, full rows and columns disappear.",
     "Játssz a gép ellen, te vagy az X és te kezdesz.": "Play against the computer, you are X and you go first.",
     "sor": "lines",
     "Sorok": "Lines",
     "Te vagy az X": "You are X",
     "Győzelem": "Win",
     "Döntetlen": "Draw",
-    "Vereség": "Loss"
+    "Vereség": "Loss",
+    "Húzd az elemeket a táblára, a teli sorok és oszlopok eltűnnek.": "Drag the pieces onto the board, full rows and columns disappear."
   }
 }
